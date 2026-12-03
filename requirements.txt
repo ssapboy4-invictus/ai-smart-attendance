@@ -2,6 +2,6 @@ streamlit
 opencv-contrib-python-headless
 pandas
 openpyxl
-streamlit-webrtc
+streamlit-webrtc>=0.48.1
 numpy
 pillow
