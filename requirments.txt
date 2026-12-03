@@ -1,7 +1,0 @@
-streamlit
-opencv-contrib-python-headless
-pandas
-openpyxl
-streamlit-webrtc
-numpy
-pillow
